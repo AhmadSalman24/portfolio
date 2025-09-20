@@ -1,0 +1,9 @@
+{
+  "name": "portfolio",
+  "scripts": {
+    "build": "next build",
+    "export": "next export",
+    "deploy": "npm run build",
+    "preview": "npm run build && npm start"
+  }
+}
